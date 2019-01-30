@@ -16,7 +16,8 @@
 El trabajo que hemos desarrollado es un bot de Telegram que se comunica con la aplicación de Decide. Dada la popularidad de los chats, hemos pensado que sería una buena idea y haría mucho más útil Decide si llevamos las votaciones de esta a la mensajería instantánea. Por eso, nuestra solución pasa por Telegram, una plataforma ampliamente conocida que integra muchas soluciones para bots. Hemos hecho uso del lenguaje Java (Spring) para hacer un middleware entre Decide y el bot. Como conclusión podemos decir que ha sido un proyecto motivador donde hemos aprendido muchas cosas.
 
 ## Introducción y contexto:
-Nuestro grupo en esta asignatura se encarga del subsistema de cabina de votación, es por ello que la idea de votar desde el móvil es muy interesante. Un bot de Telegram permite eso y más, gracias a que Decide implementa una arquitectura REST, hemos podido integrar el bot usando llamadas a la API para ejecutar acciones propias de Decide.
+Nuestro grupo en esta asignatura se encarga del subsistema de cabina de votación, es por ello que la idea de votar desde el móvil es muy interesante. Un bot de Telegram permite eso y más, gracias a que Decide implementa una arquitectura REST, hemos podido integrar el bot usando llamadas a la API para ejecutar acciones propias de Decide mientras al mismo tiempo nos integramos con el resto de modulos del mismo Decide.
+Con este Bot un usuario registrado en Decide, podrá loguearse con su cuenta desde la aplicación de ordenado o móvil de Telegram y con ella podrá ver que votaciones es candidato, votar en ellas, buscar votación específicas, etc..
 
 ## Descripción del sistema:
 //TODO
