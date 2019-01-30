@@ -78,7 +78,17 @@ Las herramientas que hemos usado para la configuración del proyecto han sido:
 
 ## Ejercicio de propuesta de cambio
 
-//TODO
+El cambio que vamos a documentar es el de traducir el cifrado de Decide a Java, para que el bot pueda votar ya que la llamada `/store/` que guarda el voto, espera un JSON con el voto cifrado.
+
+1. Se crea una nueva funcionalidad pulsando el botón `New issue` > `Nueva funcionalidad`.
+2. Creamos una rama en nuestro repositorio local desde la rama develop. Esta rama pasará a llamarse `feat-crypto`.
+3. Se empieza a codificar el algoritmo como una nueva clase `Cipher.java`. Esta clase contendrá el método `encrypt(p,g,y,msg)` y devuelve `alpha` y `beta`, que representa el voto correctamente cifrado según el algoritmo ElGamal.
+4. Cuando ha terminado la codificación y se hayan hecho las correspondientes pruebas, se procederá a hacer un push a GitHub y en local un merge de la rama `feat-crypto` a la rama `develop`.
+5. Mientras se prueban los cambios en la rama `develop`, automáticamente al haber hecho push, Travis ejecuta los tests.
+6. Tras ver que los tests pasan y en `develop` todo funciona, se hace push de la rama `develop` a GitHub. Travis ejecutará de nuevos los tests de esta rama.
+7. Al pasar los tests, se ha completado la integración con el equipo y se hace el merge `develop` a `master`.
+8. A parte de ejecutar los tests, Travis detecta que tiene que ejecutar la fase de despliegue y corre el comando para desplegar a Heroku.
+9. Se procede a eliminar la rama `feat-crypto` ya que el cambio se ha completado exitosamente.
 
 ## Conclusiones y trabajo futuro:
 
