@@ -74,6 +74,10 @@ Las herramientas que hemos usado para la configuración del proyecto han sido:
 
 - Heroku: Es donde desplegamos la aplicación.
 
+## Ejercicio de propuesta de cambio
+
+//TODO
+
 ## Conclusiones y trabajo futuro:
 
 El desarrollo del bot ha sido una experiencia interesante. Todos los miembros coincidimos que nos hemos sentido motivados por este desarrollo ya que propone un enfoque distinto al de un sistema de información que acostumbramos a desarrollar. Por otra parte, también ha sido un trabajo más costoso de lo normal ya que hemos tenido que investigar mucho sobre la API de Telegram en Java.  
