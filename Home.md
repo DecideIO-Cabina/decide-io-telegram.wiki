@@ -64,7 +64,7 @@ La construcción de nuestro bot se realiza mediante Maven. La integración conti
 
 ## Mapa de herramientas:
 
-![Mapa de herramientas](https://github.com/decide-io-telegram/doc/img/MapaHerramientas.png)
+![Mapa de herramientas](https://raw.githubusercontent.com/DecideIO-Cabina/decide-io-telegram/master/doc/img/MapaHerramientas.png)
 
 Las herramientas que hemos usado para la configuración del proyecto han sido:  
 
