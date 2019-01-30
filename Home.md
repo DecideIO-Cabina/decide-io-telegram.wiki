@@ -25,7 +25,7 @@ Con este Bot un usuario registrado en Decide, podrá loguearse con su cuenta des
 ## Planificación del proyecto:
 
 ## Planificación del proyecto:
-###Milestone 1:Sistema Funcionando con incremento
+### Milestone 1:Sistema Funcionando con incremento
 Finalización Dia 27 de Noviembre de 2018.
 
 **Reunion 10 de Octubre de 2018**
@@ -42,7 +42,7 @@ Acuerdos:
 3º Se dan a conocer las distintas limitaciones de horarios de los miembros a la hora de asistir a las sesiones prácticas, para poder alcanzar un consenso y elegir una franja horaria que satisfaga a todos los integrantes.
 4º Se acuerda que la sesión de prácticas a la que acudirá el grupo será la correspondiente a los martes de 15:30 a 17:20.
 5º Se acuerda la fecha del próximo encuentro, 15 de octubre, para decidir aspectos más concretos del proyecto.
-6º Se decide crear un grupo de mensajería Whatsapp para la comunicacioón de los miembros integrantes.
+6º Se decide crear un grupo de mensajería Whatsapp para la comunicación de los miembros integrantes.
 
 **Reunion 15 de Octubre de 2018**
 Orden del día:
@@ -56,25 +56,25 @@ Acuerdos:
 
 **Reunion 7 de Noviembre de 2018**
 Orden del día:
- 1º Acuerdo de en que consistira nuestro proyecto.
- 2º Planificación del milestone.
+1º Acuerdo de en qué consistirá nuestro proyecto. 
+2º Planificación del milestone. 
 Acuerdos: 
- 1º Tras debatir las posibles opciones se llega al acuerdo de crear un Bot para Telegram en que los usuarios de Decide puedan votar.
-2º Defido a la carga de trabajo de las Jornadas y otras asignaturas, se decide que para el dia 27 simplemente tengamos preparado el repositorio personal de trabajo del codigo y preparada la documentación de gestión de codigo e incidencias.
+1º Tras debatir las posibles opciones se llega al acuerdo de crear un Bot para Telegram en que los usuarios de Decide puedan votar. 
+2º Debido a la carga de trabajo de las Jornadas y otras asignaturas, se decide que para el día 27 simplemente tengamos preparado el repositorio personal de trabajo del código y preparada la documentación de gestión de código e incidencias.
 
-###Milestone 2:Taller de Automatización
+### Milestone 2:Taller de Automatización
 Finalización Dia 17 de Diciembre de 2018.
 
 **Reunion 28 de Noviembre de 2018**
 
 Orden del día:
-1º Discutir el feedback recibido en la defensa del M1
-2º Planificación del Milestone.
+1º Discutir el feedback recibido en la defensa del M1 
+2º Planificación del Milestone. 
 Acuerdos: 
-1º Complementar la guia sobre la gestion de codigo e issius con la información recibida.
-2º Se decide no implementar ningun codigo definitivo hasta recibir respuesta a los issius creado en los repositorios de los modulos con los que nos integraremos, se decide por ello crear actividades falsas como que el Bot pueda contar chistes para practicar y aprender como funciona Decide, asi como practicar con travis y heroku.
+1º Complementar la guía sobre la gestión de código e issius con la información recibida. 
+2º Se decide no implementar ningún código definitivo hasta recibir respuesta a los issius creado en los repositorios de los módulos con los que nos integraremos, se decide por ello crear actividades falsas cómo que el Bot pueda contar chistes para practicar y aprender como funciona Decide, así como practicar con travis y heroku.
 
-###Milestone 3:Entrega y defensa de proyectos
+### Milestone 3:Entrega y defensa de proyectos
 Finalización Dia 14 de enero de 2019.
 
 **Reunion 18 de Diciembre de 2018**
@@ -82,11 +82,10 @@ Finalización Dia 14 de enero de 2019.
 Orden del día:
 1º Discutir el feedback recibido en la defensa del M2
 2º Planificación del M3.
-
 Acuerdos: 
-1º Se decide empezar a implementar codigo del proyecto y presionar al resto de modulos a que nos pasen los metodos necesarios para poder integrar la cabina con sus modulos.
-2º Se decide empezar a con la accion de Login del Bot ya que algo que se puede implementar utilizando unicamente la API de Decide y no se depende tanto de otros modulos.
-3º Se decide implementar las acciones necesarias segun los distintos modulos nos contesten a los issius con los metodos pedidos.
+1º Se decide empezar a implementar código del proyecto y presionar al resto de módulos a que nos pasen los métodos necesarios para poder integrar la cabina con sus módulos. 
+2º Se decide empezar a con la acción de Login del Bot ya que algo que se puede implementar utilizando únicamente la API de Decide y no se depende tanto de otros módulos.
+3º Se decide implementar las acciones necesarias según los distintos módulos nos contesten a los issius con los métodos pedidos. 
 4º Se decide implementar varias acciones, como votar en un voting en concreto, recibir un listado de votings que sea candidato, etc..
 
 **Reunion 11 de enero de 2018**
@@ -95,7 +94,7 @@ Orden del día:
 1º Acuerdo de acciones a tener en cuenta de cara a la inminencia del Milestone 3
 
 Acuerdos: 
-1º Tras deliberar sobre el estado incompleto del desarrollo del proyecto ante la inminente entrega correspondiente al Milestone 3, devido a la acumulación de trabajo de otras asignaturas que ha imposibilitado a varios modulos de Decide poder tener el proyecto al dia, se acuerda asistir a dicha sesión de defensa con la intención de comunicar que el estado de la entrega es incompleto y que se realizará para la fecha correspondiente al Milestone 4.
+1º Tras deliberar sobre el estado incompleto del desarrollo del proyecto ante la inminente entrega correspondiente al Milestone 3, debido a la acumulación de trabajo de otras asignaturas que ha imposibilitado a varios módulos de Decide poder tener el proyecto al día, se acuerda asistir a dicha sesión de defensa con la intención de comunicar que el estado de la entrega es incompleto y que se realizará para la fecha correspondiente al Milestone 4.
 
 ###Milestone 4:Mejoras
 Finalización Dia 31 de enero de 2019.
@@ -107,10 +106,10 @@ Orden del día:
 2º Planificación del M4.
 
 Acuerdos: 
-1º Se decide hacer caso a los consejos dados por el profesorado respecto a nuestras ideas y aceptar que hemos cumplido con nuestra parte de querer integrarnos con otros mudolos al haber creado los issius en el pasado, por lo que deberiamos de centrarnos en terminar nuestro codigo.
-2º Se decide utilizar la wiki del repositorio de nuestro codigo para entregar la documentación necesaria y pedida por el profesorado.
-3º Gracias a la entrega del M3 muchos modulos han acabado varios de los metodos necesarios para nosotros, por ello se empezara a implementar todas las acciones restantes del bot con la mayor brevedad que nos permita la carga de los examenes del cuatrimestre.
-4º En caso de que para el dia de la entrega no se tuviese los metodos necesarios, utilizaremos metodos auxiliares creados por nosotros para evitar que el Bot falle de forma critica por alguna acción.
+1º Se decide hacer caso a los consejos dados por el profesorado respecto a nuestras ideas y aceptar que hemos cumplido con nuestra parte de querer integrarnos con otros módolos al haber creado los issius en el pasado, por lo que deberíamos de centrarnos en terminar nuestro código.
+2º Se decide utilizar la wiki del repositorio de nuestro código para entregar la documentación necesaria y pedida por el profesorado.
+3º Gracias a la entrega del M3 muchos módulos han acabado varios de los métodos necesarios para nosotros, por ello se empezará a implementar todas las acciones restantes del bot con la mayor brevedad que nos permita la carga de los exámenes del cuatrimestre.
+4º En caso de que para el dia de la entrega no se tuviese los métodos necesarios, utilizaremos métodos auxiliares creados por nosotros para evitar que el Bot falle de forma critica por alguna acción.
 
 ## Entorno de desarrollo:
 El bot se implementa en Java y utiliza Maven para la gestión de dependencias, por lo que cualquier IDE que soporte estas tecnologías es suficiente. Nosotros utilizamos Eclipse 2018‑09. Sólo es necesario clonar el proyecto y ejecutarlo como aplicación de Spring Boot desde CabinaTelegramApplication.java
