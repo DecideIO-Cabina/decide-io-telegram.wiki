@@ -56,7 +56,7 @@ Para pasar los cambios de la rama "develop" a la rama de "master" se ha seguido 
 
 ## Gestión de la construcción e integración continua:
 
-La construcción de nuestro bot se realiza mediante Maven. La integración continua que hacemos es con Travis CI. El fichero `.travis.yml` contiene todos los comandos Maven para instalar el proyecto en remoto. Primero se instala el proyecto y luego ejecuta los tests, independientemente de la rama en la que se encuentre. Si se está en la rama `master` se ejecutará además la fase deploy que desplegará el proyecto en Heroku con el comando 
+La construcción de nuestro bot se realiza mediante Maven. La integración continua que hacemos es con Travis CI. El fichero `.travis.yml` contiene todos los comandos Maven para instalar el proyecto en remoto. Primero se instala el proyecto y luego ejecuta los tests, independientemente de la rama en la que se encuentre. Si se está en la rama `master` se ejecutará además la fase deploy que desplegará, si no hay errores, el proyecto en Heroku con el comando `mvn clean verify`.  
 
 ## Gestión de liberaciones, despliegue y entregas:
 //TODO
