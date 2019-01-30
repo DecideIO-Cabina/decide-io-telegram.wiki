@@ -8,8 +8,9 @@
 * Núñez Arenas, Agustín: 5
 * Ríos Zea, Alberto: 4
 ## Enlaces de interés:
-* repositorio de código: https://github.com/DecideIO-Cabina/decide-io-telegram
-* sistema desplegado
+* Repositorio de código: https://github.com/DecideIO-Cabina/decide-io-telegram
+* Repositorio Integrado: https://github.com/DecideIO-Cabina/decide-io
+* Portal de Opera: http://opera.eii.us.es/egc/public/trabajo/ver/id/106
 
 ## Resumen:
 El trabajo que hemos desarrollado es un bot de Telegram que se comunica con la aplicación de Decide. Dada la popularidad de los chats, hemos pensado que sería una buena idea y haría mucho más útil Decide si llevamos las votaciones de esta a la mensajería instantánea. Por eso, nuestra solución pasa por Telegram, una plataforma ampliamente conocida que integra muchas soluciones para bots. Hemos hecho uso del lenguaje Java (Spring) para hacer un middleware entre Decide y el bot. Como conclusión podemos decir que ha sido un proyecto motivador donde hemos aprendido muchas cosas.
