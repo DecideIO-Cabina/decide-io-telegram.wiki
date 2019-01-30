@@ -25,7 +25,7 @@ El sistema ha sido implementado bajo el lenguaje Java debido al mayor conocimien
 
 En cuanto a la funcionalidad, el sistema permite introducir las credenciales y, para cada usuario, ver las votaciones que por censo pertenecen al usuario, participar en una de ellas después de conocer su id por la opción anterior y ver todas las votaciones públicas.
 
-## Cambios desarrollados para el proyecto
+### Cambios desarrollados para el proyecto
 En cuanto a cambios desarrollados para el proyecto no se han implementado cambios ya que el sistema trabaja con Decide pero no lo modifica.
 
 
