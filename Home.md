@@ -8,7 +8,7 @@
 * Núñez Arenas, Agustín: 5
 * Ríos Zea, Alberto: 4
 ## Enlaces de interés:
-* repositorio de código
+* repositorio de código: https://github.com/DecideIO-Cabina/decide-io-telegram
 * sistema desplegado
 
 ## Resumen:
