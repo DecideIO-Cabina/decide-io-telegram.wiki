@@ -64,6 +64,8 @@ La construcción de nuestro bot se realiza mediante Maven. La integración conti
 
 ## Mapa de herramientas:
 
+![Mapa de herramientas]('https://github.com/decide-io-telegram/doc/img/Mapa de Herramientas.png')
+
 Las herramientas que hemos usado para la configuración del proyecto han sido:  
 
 - Git/GitHub: Hemos trabajado con Git para la gestión del código fuente. Todo el trabajo de los miembros del equipo se ha subido a GitHub regularmente para integrar los cambios. El repositorio de GitHub está configurado para que aplique las tareas de Travis.
