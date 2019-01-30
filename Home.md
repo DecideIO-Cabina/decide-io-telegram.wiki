@@ -20,7 +20,14 @@ Nuestro grupo en esta asignatura se encarga del subsistema de cabina de votació
 Con este Bot un usuario registrado en Decide, podrá loguearse con su cuenta desde la aplicación de ordenado o móvil de Telegram y con ella podrá ver que votaciones es candidato, votar en ellas, buscar votación específicas, etc..
 
 ## Descripción del sistema:
-//TODO
+
+El sistema ha sido implementado bajo el lenguaje Java debido al mayor conocimiento de este por parte de los miembros del grupo. El sistema trabaja en una arquitectura cliente-servidor en el que Decide actúa como servidor, el bot de Telegram como cliente y el sistema es un middleware entre ambos que coordina todos los comandos.
+
+En cuanto a la funcionalidad, el sistema permite introducir las credenciales y, para cada usuario, ver las votaciones que por censo pertenecen al usuario, participar en una de ellas después de conocer su id por la opción anterior y ver todas las votaciones públicas.
+
+## Cambios desarrollados para el proyecto
+En cuanto a cambios desarrollados para el proyecto no se han implementado cambios ya que el sistema trabaja con Decide pero no lo modifica.
+
 
 ## Planificación del proyecto:
 
